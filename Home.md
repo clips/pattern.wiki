@@ -5,3 +5,4 @@ http://www.clips.ua.ac.be/pages/pattern
 
 Developer documentation:  
 http://www.clips.ua.ac.be/pages/pattern-dev
+
