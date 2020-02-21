@@ -8,7 +8,7 @@ modules: [web](https://github.com/clips/pattern/wiki/pattern-web) | [db](https:/
 [search](https://github.com/clips/pattern/wiki/pattern-search) | [vector](https://github.com/clips/pattern/wiki/pattern-vector) |
 [graph](https://github.com/clips/pattern/wiki/pattern-graph).
 
-<img src="/media/pattern_schema.gif" width="620" height="180" />
+<img src="media/pattern_schema.gif" width="620" height="180" />
 
 ------------------------------------------------------------------------
 

@@ -9,7 +9,7 @@ modules: web | [db](https://github.com/clips/pattern/wiki/pattern-db) | [en](htt
 [search](https://github.com/clips/pattern/wiki/pattern-search) | [vector](https://github.com/clips/pattern/wiki/pattern-vector) |
 [graph](https://github.com/clips/pattern/wiki/pattern-graph).
 
-<img src="/media/pattern_schema.gif" width="620" height="180" />
+<img src="media/pattern_schema.gif" width="620" height="180" />
 
 ------------------------------------------------------------------------
 
@@ -72,7 +72,7 @@ the content (e.g., HTML source code). The constructor's `method` parameter defin
 
     url.open(timeout=10, proxy=None)
     url.download(timeout=10, cached=True, throttle=0, proxy=None, unicode=False)
-    url.copy()
+    url.copy() 
 
 -   `URL()` expects a string that starts
     with a valid protocol (e.g. `http://`).`
@@ -97,7 +97,7 @@ the file extension from a file name:
 
     >>> from pattern.web import URL, extension
     >>>  
-    >>> url = URL('http://www.clips.ua.ac.be/media/pattern_schema.gif')
+    >>> url = URL('http://www.clips.ua.ac.bemedia/pattern_schema.gif')
     >>> f = open('test' + extension(url.page), 'wb') # save as test.gif
     >>> f.write(url.download())
     >>> f.close()
@@ -121,7 +121,7 @@ sniffing the filename extension (which may be omitted).
 
     >>> from pattern import URL, MIMETYPE_IMAGE
     >>>  
-    >>> url = URL('http://www.clips.ua.ac.be/media/pattern_schema.gif')
+    >>> url = URL('http://www.clips.ua.ac.bemedia/pattern_schema.gif')
     >>> print url.mimetype in MIMETYPE_IMAGE
 
     True
@@ -309,7 +309,7 @@ similar to a search field and a results page in a browser.
     engine.throttle             # Time between requests (being nice to server).
     engine.language             # Restriction for Result.language (e.g., 'en').
 
-    engine.search(query,
+    engine.search(query, 
         type = SEARCH,          # SEARCH | IMAGE | NEWS
        start = 1,               # Starting page.
        count = 10,              # Results per page.
@@ -582,14 +582,14 @@ translated string in the given language.
 `Google.identify()` returns a `(language` `code,` `confidence)`-tuple for a given string.
 
     >>> from pattern.web import Google
-    >>>
+    >>> 
     >>> s = "C'est un lapin, lapin de bois. Quoi? Un cadeau."
     >>> g = Google()
     >>> print g.translate(s, input='fr', output='en', cached=False)
     >>> print g.identify(s)
 
     u"It's a rabbit, wood. What? A gift."
-    (u'fr', 0.76)
+    (u'fr', 0.76) 
 
 Remember to activate the Translate API in the [Google API
 Console](https://code.google.com/apis/console). Max. 1,000 characters
@@ -612,7 +612,7 @@ seen tweet id:
     >>> from pattern.web import Twitter
     >>>
     >>> t = Twitter()
-    >>> i = None
+    >>> i = None 
     >>> for j in range(3):
     >>>     for tweet in t.search('win', start=i, count=10):
     >>>         print tweet.text
@@ -631,10 +631,10 @@ live stream of `Result` objects. A `Stream` is a Python list that accumulates ea
 time `Stream.update()` is called:
 
     >>> from pattern.web import Twitter
-    >>>
+    >>> 
     >>> s = Twitter().stream('#fail')
     >>> for i in range(10):
-    >>>     time.sleep(1)
+    >>>     time.sleep(1) 
     >>>     s.update(bytes=1024)
     >>>     print s[-1].text if s else ''
 
@@ -709,14 +709,14 @@ section has a title and a number of paragraphs that belong together.
     section.string              # Section plaintext unicode string.
     section.content             # Section string minus title.
     section.level               # Section nested depth (from 0).
-    section.links               # List of titles of linked articles.
+    section.links               # List of titles of linked articles. 
     section.tables              # List of WikipediaTable objects.
 
 The following example downloads a Wikipedia article and prints the title
 of each section, indented according to the section level:
 
     >>> from pattern.web import Wikipedia
-    >>>
+    >>> 
     >>> article = Wikipedia().search('cat')
     >>> for section in article.sections:
     >>>    print repr(' ' * section.level + section.title)
@@ -730,7 +730,7 @@ of each section, indented according to the section level:
     u'  Sociability'
     u'  Grooming'
     u'  Fighting'
-    ...
+    ... 
 
 ### Wikipedia article tables
 
@@ -789,7 +789,7 @@ predicate and/or object can be given as `?variables`. The `Result` objects in 
 additional properties:
 
     >>> from pattern.web import DBPedia
-    >>>
+    >>> 
     >>> sparql = '\n'.join((
     >>>     'prefix dbo: <http://dbpedia.org/ontology/>',
     >>>     'select ?person ?place where {',
@@ -826,27 +826,27 @@ id of a post or a comment to `Facebook.search(id, type=LIKES)` to retrieve
 users that liked it.
 
     >>> from pattern.web import Facebook, NEWS, COMMENTS, LIKES
-    >>>
+    >>> 
     >>> fb = Facebook(license='your key')
     >>> me = fb.profile(id=None) # user info dict
-    >>>
+    >>> 
     >>> for post in fb.search(me['id'], type=NEWS, count=100):
     >>>     print repr(post.id)
     >>>     print repr(post.text)
     >>>     print repr(post.url)
     >>>     if post.comments > 0:
-    >>>         print '%i comments' % post.comments
+    >>>         print '%i comments' % post.comments 
     >>>         print [(r.text, r.author) for r in fb.search(post.id, type=COMMENTS)]
     >>>     if post.likes > 0:
-    >>>         print '%i likes' % post.likes
+    >>>         print '%i likes' % post.likes 
     >>>         print [r.author for r in fb.search(post.id, type=LIKES)]
 
     u'530415277_10151455896030278'
     u'Tom De Smedt likes CLiPS Research Center'
     u'http://www.facebook.com/CLiPS.UA'
-    1 likes
+    1 likes 
     [(u'485942414773810', u'CLiPS Research Center')]
-    ....
+    .... 
 
 The maximum `count` for `COMMENTS` and `LIKES` is 1000 (by default, 10). 
 
@@ -863,7 +863,7 @@ Mark Pilgrim's [Universal Feed Parser](http://www.feedparser.org/).
 RSS or Atom news feed and returns a list of `Result` objects.
 
     >>> from pattern.web import Newsfeed
-    >>>
+    >>> 
     >>> NATURE = 'http://www.nature.com/nature/current_issue/rss/index.html'
     >>> for result in Newsfeed().search(NATURE)[:5]:
     >>>     print repr(result.title)
@@ -910,13 +910,13 @@ is more common in search results.
 Now let's see who is more dangerous:
 
     >>> from pattern.web import sort
-    >>>
+    >>> 
     >>> results = sort(terms=[
-    >>>   'arnold schwarzenegger',
-    >>>   'chuck norris',
-    >>>   'dolph lundgren',
+    >>>   'arnold schwarzenegger', 
+    >>>   'chuck norris', 
+    >>>   'dolph lundgren', 
     >>>   'steven seagal',
-    >>>   'sylvester stallone',
+    >>>   'sylvester stallone', 
     >>>   'mickey mouse'], context='dangerous', prefix=True)
     >>>
     >>> for weight, term in results:
@@ -989,7 +989,7 @@ The following example downloads a HTML document and keeps a minimal
 amount of formatting (headings, bold, links).
 
     >>> from pattern.web import URL, plaintext
-    >>>
+    >>> 
     >>> s = URL('http://www.clips.ua.ac.be').download()
     >>> s = plaintext(s, keep={'h1':[], 'h2':[], 'strong':[], 'a':['href']})
     >>> print s
@@ -1017,11 +1017,11 @@ available as separate functions:
 
     decode_entities(string)     # '&lt;' => '<'
 
-    encode_entities(string)     # '<' => '&lt;'
+    encode_entities(string)     # '<' => '&lt;' 
 
     decode_url(string)          # 'and%2For' => 'and/or'
 
-    encode_url(string)          # 'and/or' => 'and%2For'
+    encode_url(string)          # 'and/or' => 'and%2For' 
 
     collapse_spaces(string, indentation=False, replace=' ')
 
@@ -1148,13 +1148,13 @@ Overview of CSS selectors:
 </table>
 
     >>> from pattern.web import Element
-    >>>
+    >>> 
     >>> div = Element('<div> <a>1st</a> <a>2nd<a> </div>')
     >>> print div('a:first-child')
     >>> print div('a:first-child')[0].source
 
-    [Element(tag='a')]
-    <a>1st</a>
+    [Element(tag='a')] 
+    <a>1st</a> 
 
 ### DOM
 
@@ -1173,7 +1173,7 @@ directly from the HTML source. This is called *screen scraping*, and
 many websites will strongly dislike it.
 
     >>> from pattern.web import URL, DOM, plaintext
-    >>>
+    >>> 
     >>> url = URL('http://www.reddit.com/top/')
     >>> dom = DOM(url.download(cached=True))
     >>> for e in dom('div.entry')[:3]: # Top 3 reddit entries.
@@ -1182,7 +1182,7 @@ many websites will strongly dislike it.
 
     u'Invisible Kitty'
     u'Naturally, he said yes.'
-    u"I'd just like to remind everyone that /r/minecraft exists and not everyone wants"
+    u"I'd just like to remind everyone that /r/minecraft exists and not everyone wants" 
      "to have 10 Minecraft posts a day on their front page."
 
 *  
@@ -1194,11 +1194,11 @@ instead of `"http://"`).
 To get the absolute URL, you can use the `abs()` function in combination with `URL.redirect`:
 
     >>> from pattern.web import URL, DOM, abs
-    >>>
+    >>> 
     >>> url = URL('http://www.clips.ua.ac.be')
     >>> dom = DOM(url.download())
     >>> for link in dom('a'):
-    >>>     print abs(link.attributes.get('href',''), base=url.redirect or url.string)
+    >>>     print abs(link.attributes.get('href',''), base=url.redirect or url.string) 
 
  
 
@@ -1217,15 +1217,15 @@ The `PDF` object (based on
 source text from a PDF file.
 
     >>> from pattern.web import URL, PDF
-    >>>
+    >>> 
     >>> url = URL('http://www.clips.ua.ac.be/sites/default/files/ctrs-002_0.pdf')
     >>> pdf = PDF(url.download())
     >>> print pdf.string
 
     CLiPS Technical Report series 002 September 7, 2010
-    Tom De Smedt, Vincent Van Asch, Walter Daelemans
+    Tom De Smedt, Vincent Van Asch, Walter Daelemans 
     Computational Linguistics & Psycholinguistics Research Center
-    ...
+    ... 
 
 URLs linking to a PDF document can be identified with: `URL.mimetype` `in` `MIMETYPE\_PDF`.
 
@@ -1322,7 +1322,7 @@ will prefer internal links.
 
     >>> from pattern.web import Crawler
     >>>
-    >>> class Polly(Crawler):
+    >>> class Polly(Crawler): 
     >>>     def visit(self, link, source=None):
     >>>         print 'visited:', repr(link.url), 'from:', link.referrer
     >>>     def fail(self, link):
@@ -1351,20 +1351,20 @@ waiting for the `delay` on a domain) it
 yields (`None`, `None`).
 
     crawl(
-        links = [],
-      domains = [],
-        delay = 20.0,
-         sort = FIFO,
+        links = [], 
+      domains = [], 
+        delay = 20.0, 
+         sort = FIFO, 
        method = DEPTH, **kwargs)
 
     >>> from pattern.web import crawl
-    >>>
+    >>> 
     >>> for link, source in crawl('http://www.clips.ua.ac.be/', delay=3, throttle=3):
     >>>     print link
 
     Link(url=u'http://www.clips.ua.ac.be/')
     Link(url=u'http://www.clips.ua.ac.be/#navigation')
-    Link(url=u'http://www.clips.ua.ac.be/computational-linguistics')
+    Link(url=u'http://www.clips.ua.ac.be/computational-linguistics') 
     ...
 
  
@@ -1410,7 +1410,7 @@ may also work with other services, by passing the server address to the
 The following example retrieves spam e-mails containing the word "wish":
 
     >>> from pattern.web import Mail, GMAIL, SUBJECT
-    >>>
+    >>> 
     >>> gmail = Mail(username='...', password='...', service=GMAIL)
     >>> print gmail.folders.keys()
 
@@ -1462,8 +1462,8 @@ number of world capital cities and returns a tuple (`latitude`, `longitude`, `IS
 This is useful in combination with the `geo` parameter for `Twitter.search()` to obtain regional tweets:
 
     >>> from pattern.web import Twitter
-    >>> from pattern.web.locale import geocode
-    >>>
+    >>> from pattern.web.locale import geocode 
+    >>> 
     >>> twitter = Twitter(language='en')
     >>> for tweet in twitter.search('restaurant', geo=geocode('Brussels')[:2]):
     >>>      print tweet.text

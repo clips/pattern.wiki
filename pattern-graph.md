@@ -9,7 +9,7 @@ modules: [web](https://github.com/clips/pattern/wiki/pattern-web) | [db](https:/
 [en](https://github.com/clips/pattern/wiki/pattern-en) | [search](https://github.com/clips/pattern/wiki/pattern-search) |
 [vector](https://github.com/clips/pattern/wiki/pattern-vector) | graph.
 
-<img src="/media/pattern_schema.gif" width="620" height="180" />
+<img src="media/pattern_schema.gif" width="620" height="180" />
 
 ------------------------------------------------------------------------
 
@@ -264,7 +264,7 @@ For example:
 <tr class="odd">
 <td><p>When sorted by `Node.weight` (i.e., eigenvector centrality), <em>sound</em> is the most important node in the network. This can be explained by observing the visualization on the right. Most nodes (indirectly) connect to <em>sound</em> or <em>tail</em>. No nodes connect to <em>dog</em> or <em>cat</em>, so these are the least important in the network (weight `0.0`).</p>
 <p>By default, nodes with a higher height will have a larger radius in the visualization.</p></td>
-<td><img src="/media/pattern_graph3.jpg" width="170" height="155" /></td>
+<td><img src="media/pattern_graph3.jpg" width="170" height="155" /></td>
 </tr>
 </tbody>
 </table>
@@ -585,9 +585,9 @@ Javascript string that initializes the `Graph` in variable `g` (which will dra
 
 Below is a standalone demonstration of graph.js, without using `export()` or canvas.js. The `Graph.loop()` method fires the spring layout
 algorithm (<span class="link-maintenance">[view live
-demo](/media/pattern-graph/random)</span>).
+demo](media/pattern-graph/random)</span>).
 
-<img src="/media/pattern_graph4.jpg" class="border" width="610" height="390" />
+<img src="media/pattern_graph4.jpg" class="border" width="610" height="390" />
 
     <!doctype html> 
     <html>

@@ -7,7 +7,7 @@ modules: [web](https://github.com/clips/pattern/wiki/pattern-web) | [db](https:/
 [en](https://github.com/clips/pattern/wiki/pattern-en) | search <span class="blue"> </span>|
 [vector](https://github.com/clips/pattern/wiki/pattern-vector) | [graph](https://github.com/clips/pattern/wiki/pattern-graph).
 
-<img src="/media/pattern_schema.gif" width="620" height="180" />
+<img src="media/pattern_schema.gif" width="620" height="180" />
 
 ------------------------------------------------------------------------
 
@@ -563,7 +563,7 @@ The following example creates a rule-based taxonomy from the `pattern.en.wordnet
 <tbody>
 <tr class="odd">
 <td style="text-align: center;"><p><br />
-<img src="/media/pattern-search-taxonomy.jpg" width="300" height="163" /></p>
+<img src="media/pattern-search-taxonomy.jpg" width="300" height="163" /></p>
 <p><span style="display: inline !important;"><br />
 *wordnet taxonomy example*</span></p></td>
 </tr>

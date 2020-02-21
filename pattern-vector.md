@@ -9,7 +9,7 @@ modules: [web](https://github.com/clips/pattern/wiki/pattern-web) | [db](https:/
 [en](https://github.com/clips/pattern/wiki/pattern-en) | [search](https://github.com/clips/pattern/wiki/pattern-search) <span
 class="blue"> </span>| vector | [graph](https://github.com/clips/pattern/wiki/pattern-graph).
 
-<img src="/media/pattern_schema.gif" width="620" height="180" />
+<img src="media/pattern_schema.gif" width="620" height="180" />
 
 ------------------------------------------------------------------------
 
@@ -532,7 +532,7 @@ commonly occur after the word *nice*:
 <tbody>
 <tr class="odd">
 <td><p><br />
-<img src="/media/pattern-vector-lsa1.jpg" /></p></td>
+<img src="media/pattern-vector-lsa1.jpg" /></p></td>
 </tr>
 </tbody>
 </table>
@@ -728,8 +728,8 @@ between document vectors with cosine similarity.
 <table>
 <tbody>
 <tr class="odd">
-<td style="text-align: center;"><img src="/media/pattern-vector-cluster1.jpg" width="249" height="125" />*random points in 2D*</td>
-<td style="text-align: center;"><img src="/media/pattern-vector-cluster2.jpg" width="249" height="125" />*points by distance to centroid*</td>
+<td style="text-align: center;"><img src="media/pattern-vector-cluster1.jpg" width="249" height="125" />*random points in 2D*</td>
+<td style="text-align: center;"><img src="media/pattern-vector-cluster2.jpg" width="249" height="125" />*points by distance to centroid*</td>
 </tr>
 </tbody>
 </table>
@@ -940,7 +940,7 @@ The `NB`, `KNN`, `SLP` and
 ### Training a classifier
 
 Say we have a corpus of a 1,000 short movie reviews
-(<a href="/media/reviews.csv.zip" class="link-maintenance">reviews.csv.zip</a>),
+(<a href="media/reviews.csv.zip" class="link-maintenance">reviews.csv.zip</a>),
 each with a star rating given by the reviewer or customer. The corpus
 contains such instances as:
 
@@ -1435,8 +1435,8 @@ function.
 <table>
 <tbody>
 <tr class="odd">
-<td style="text-align: center;"><img src="/media/pattern-vector-svm1.jpg" width="178" height="148" />*complex in low dimension*</td>
-<td style="text-align: center;"><img src="/media/pattern-vector-svm2.jpg" width="190" height="148" />*simple in higher dimension*</td>
+<td style="text-align: center;"><img src="media/pattern-vector-svm1.jpg" width="178" height="148" />*complex in low dimension*</td>
+<td style="text-align: center;"><img src="media/pattern-vector-svm2.jpg" width="190" height="148" />*simple in higher dimension*</td>
 </tr>
 </tbody>
 </table>
