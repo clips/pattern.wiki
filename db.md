@@ -3,10 +3,10 @@ Unicode CSV files and Python's datetime. It offers a convenient way to
 work with tabular data, for example retrieved with the pattern.web
 module.
 
-It can be used by itself or with other [pattern](/pages/pattern)
-modules: [web](/pages/pattern-web) | db | [en](/pages/pattern-en) |
-[search](/pages/pattern-search) <span class="blue"></span> |
-[vector](/pages/pattern-vector) | [graph](/pages/pattern-graph).
+It can be used by itself or with other [pattern](https://github.com/clips/pattern/wiki/pattern)
+modules: [web](https://github.com/clips/pattern/wiki/pattern-web) | db | [en](https://github.com/clips/pattern/wiki/pattern-en) |
+[search](https://github.com/clips/pattern/wiki/pattern-search) <span class="blue"></span> |
+[vector](https://github.com/clips/pattern/wiki/pattern-vector) | [graph](https://github.com/clips/pattern/wiki/pattern-graph).
 
 <img src="/media/pattern_schema.gif" width="620" height="180" />
 
@@ -44,11 +44,11 @@ necessary) and returns an `SQLITE` or
 name in the current folder.
 
     db = Database(
-          name, 
-          host = 'localhost', 
-          port = 3306, 
-      username = 'root', 
-      password = '', 
+          name,
+          host = 'localhost',
+          port = 3306,
+      username = 'root',
+      password = '',
           type = SQLITE
     )
 
@@ -61,14 +61,14 @@ name in the current folder.
     db.tables                   # Dictionary of (name, Table)-items.
     db.relations                # List of relations, see Database.link().
     db.query                    # Last executed SQL query.
-    db.connected                # True after Database.connect(). 
+    db.connected                # True after Database.connect().
 
     db.connect()                # Happens automatically.
     db.disconnect()
 
     db.create(table, fields=[])
     db.remove(table)
-    db.link(table1, field1, table2, field2, join=LEFT) 
+    db.link(table1, field1, table2, field2, join=LEFT)
 
     db.execute(SQL, commit=False)
     db.commit()
@@ -94,7 +94,7 @@ primary keys.
 
     field(name, type=STRING, default=None, index=False, optional=True)
 
-    pk(name='id') # field('id', INTEGER, index=PRIMARY, optional=False) 
+    pk(name='id') # field('id', INTEGER, index=PRIMARY, optional=False)
 
 <table>
 <tbody>
@@ -211,9 +211,9 @@ given name exists. An existing table can be retrieved with `Database.tables\[nam
     table.remove(id, commit=True)
 
     table.filter(*args, **kwargs)
-    table.search(*args, **kwargs) 
+    table.search(*args, **kwargs)
 
-    table.xml                   # XML string with the table schema and rows. 
+    table.xml                   # XML string with the table schema and rows.
     table.datasheet             # Datasheet object (see below).
 
 -   `Table.rows()` returns a list of all
@@ -235,11 +235,11 @@ field name → `Schema` items.
     schema = Table.schema[fieldname]
 
     schema.name                 # Field name.
-    schema.type                 # STRING, INTEGER, FLOAT, TEXT, BLOB, BOOLEAN, DATE 
+    schema.type                 # STRING, INTEGER, FLOAT, TEXT, BLOB, BOOLEAN, DATE
     schema.length               # STRING field length.
     schema.default              # Default value.
     schema.index                # PRIMARY | UNIQUE | True | False
-    schema.optional             # True or False. 
+    schema.optional             # True or False.
 
     >>> from pattern.db import Database
     >>>
@@ -251,7 +251,7 @@ field name → `Schema` items.
 
     ['id', 'name', 'tail', 'date_birth', 'date_created']
     STRING
-    80 
+    80
 
 ### Append row
 
@@ -265,7 +265,7 @@ style="color: #333333; font-family: Inconsolata, 'Courier New', Courier, monospa
 
     >>> db.pets.append(name=u'Schrödinger', date_birth=date('2009-08-12'))
 
-    >>> db.pets.append({'name': u'Schrödinger', 'date_birth': date('2009-08-12')}) 
+    >>> db.pets.append({'name': u'Schrödinger', 'date_birth': date('2009-08-12')})
 
     >>> db.pets.append((u'Schrödinger', 'cat', True, date('2009-08-12')) # in-order
 
@@ -281,7 +281,7 @@ filters with `any()` or `all()`. In the last example, all rows with
 
     >>> db.pets.update(1, {'type': 'cat'})
 
-    >>> db.pets.update(eq('type', 'cat'), tail=True) 
+    >>> db.pets.update(eq('type', 'cat'), tail=True)
 
 ### Remove row
 
@@ -315,7 +315,7 @@ also be given as a dictionary:
 
     >>> db.pets.filter(ALL, type='*at')            # type='cat' OR 'hat' OR 'brat', ...
 
-    >>> db.pets.filter(ALL, type='cat', tail=True) # type='cat' AND tail=True 
+    >>> db.pets.filter(ALL, type='cat', tail=True) # type='cat' AND tail=True
 
     >>> db.pets.filter('id', {'type': 'cat', 'tail': True})
 
@@ -332,7 +332,7 @@ More complex queries can be constructed with a `Query`.
 ordering rows by field value(s). It can include fields from other,
 related tables.
 
-    query = Table.search( 
+    query = Table.search(
          fields = ALL,
         filters = [],
       relations = [],
@@ -453,7 +453,7 @@ is named Taxi.
     >>>  
     >>> db.pets.search(filters=all(eq('name', 'Taxi'), eq('type', 'cat')))
     >>> db.pets.search(filters=any(eq('name', 'Taxi'), eq('type', 'cat')))
-    >>> db.pets.search(filters=any(name='Taxi', type='cat')) 
+    >>> db.pets.search(filters=any(name='Taxi', type='cat'))
 
 Lists created with `all()` and `any()` can be nested to define complex search
 criteria. The example below matches all pets that are cats, and whose
@@ -468,7 +468,7 @@ name starts with Fluff- OR ends with a -y:
 The syntax can even be more concise:
 
     >>> for row in db.pets.search(filters=all(name=('Fluff*', '*y'), type='cat')):
-    >>>     print row 
+    >>>     print row
 
 ### Query relation
 
@@ -551,7 +551,7 @@ Hofstadter
     >>> from pattern.db import Database, field, pk, INTEGER as I
     >>>  
     >>> db = Database('pizza_delivery')
-    >>> 
+    >>>
     >>> db.create( 'products', (pk(), field('name'), field('price', I)))
     >>> db.create('customers', (pk(), field('name')))
     >>> db.create(   'orders', (pk(), field('product', I), field('customer', I)))
@@ -583,9 +583,9 @@ human-readable invoice:
     >>> for row in q:
     >>>     print q.record(row)
 
-    { 'orders.id'      : 1, 
+    { 'orders.id'      : 1,
       'customers.name' : u'Hofstadter',
-      'products.name'  : u'pizza', 
+      'products.name'  : u'pizza',
       'products.price' : 15 }
 
 If a relation is used repeatedly, define it once with `Database.link()`. It will be available in
@@ -680,14 +680,14 @@ headers, where `type` can be `STRING`, `TEXT`, `INTEGER`, `FLOAT`, `BOOLEAN`, `B
     datasheet.rows              # List of rows (each row = list of values).
     datasheet.columns           # List of columns (each column = list of values).
     datasheet.fields            # List of (name, type) column headers.
-    datasheet.<field>           # List of column values. 
+    datasheet.<field>           # List of column values.
 
     datasheet[i]                # Row at index i.
     datasheet[i, j]             # Value in row i at column j.
     datasheet[i1:i2, j]         # Slice of column j from rows i1-i2.
     datasheet[i, j1:j2]         # Slice of columns j1-j2 from row i.
     datasheet[i1:i2, j1:j2]     # Datasheet with columns j1-j2 from rows i1-i2.
-    datasheet[:]                # Datasheet copy. 
+    datasheet[:]                # Datasheet copy.
 
     datasheet.insert(i, row, default=None)
     datasheet.append(row, default=None)
@@ -715,12 +715,12 @@ headers, where `type` can be `STRING`, `TEXT`, `INTEGER`, `FLOAT`, `BOOLEAN`, `B
 For example:
 
     >>> from pattern.db import Datasheet
-    >>> 
+    >>>
     >>> ds = Datasheet()
     >>> ds.append((u'Schrödinger', 'cat'))
     >>> ds.append((u'Hofstadter', 'cat'))
     >>> ds.save('pets.csv')
-    >>> 
+    >>>
     >>> ds = Datasheet.load('pets.csv')
     >>> print ds
 
@@ -741,18 +741,18 @@ the values in column `j`. For example,
 `lambda` `date:` `date.year` groups a column of `Date` objects by year.
 
     >>> from pattern.db import Datasheet, pprint
-    >>> 
+    >>>
     >>> ds = Datasheet(rows=[
     >>>     (1, u'Schrödinger', 'cat'),
     >>>     (2, u'Hofstadter',  'cat'),
     >>>     (3, u'Taxi',        'dog')
     >>> ])
-    >>> 
+    >>>
     >>> g = ds.copy(columns=[2, 0]) # A copy with type & id.
     >>> g = g.group(0, COUNT)       # Group type, count rows per type.
     >>> pprint(g, fill='')
 
-    cat  2 
+    cat  2
     dog  1   
 
 ### Sorting rows & columns
@@ -795,13 +795,13 @@ imported (first line in CSV). In this case, the data type for each
 column (`STRING`, `INTEGER`, `FLOAT`, `BOOLEAN` or `DATE`) is explicitly known and no `encoder` or `decoder` is needed.
 
     >>> from pattern.db import Datasheet, STRING, DATE, date
-    >>> 
+    >>>
     >>> ds = Datasheet(fields=(('name', STRING), ('date', DATE)))
     >>> ds.append((u'Schrödinger', date('1887-08-12')))
     >>> ds.append((u'Hofstadter', date('1945-02-15')))
     >>>  
     >>> ds.save('pets.csv', headers=True)
-    >>> 
+    >>>
     >>> ds = Datasheet.load('pets.csv', headers=True)
     >>> print ds[0]
 
@@ -811,7 +811,7 @@ The `csv()` function can also be used
 instead of `Datasheet.load()`:
 
     >>> from pattern.db import csv
-    >>> 
+    >>>
     >>> for name, date in csv('pets.csv', separator=',', headers=True):
     >>>     print name, date
 
@@ -917,7 +917,7 @@ or subtract time to a `Date`:
     time(days=0, seconds=0, minutes=0, hours=0)
 
     >>> from pattern.db import date, time
-    >>> 
+    >>>
     >>> d  = date('23 august 2011')
     >>> d += time(days=2, hours=5)
     >>> print type(d)
@@ -926,7 +926,7 @@ or subtract time to a `Date`:
 
     <class 'pattern.db.Date'>
     2011-08-25 05:00:00
-    2011, 8, 25 
+    2011, 8, 25
 
  
 
