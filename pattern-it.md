@@ -641,7 +641,7 @@ class="inline_code"
 style="font-family: Courier, monospace; font-size: 12px;">split()</span>.
 The `parse()` function annotates words in
 the given string with their part-of-speech
-<a href="/pages/mbsp-tags" class="link-maintenance">tags</a> (e.g.,
+<a href="https://github.com/clips/pattern/wiki/mbsp-tags" class="link-maintenance">tags</a> (e.g.,
 `NN` for nouns and `VB` for verbs). The `parsetree()` function takes a string and
 returns a tree of nested objects (`Text` → `Sentence` → `Chunk` → `Word`). The `split()` function takes the output of `parse()` and returns a `Text`. See the `pattern.en` documentation (<span
 class="link-maintenance"

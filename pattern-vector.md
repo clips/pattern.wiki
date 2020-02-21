@@ -78,7 +78,7 @@ algorithm](http://tartarus.org/%7Emartin/PorterStemmer/)).
 
 With `count(stemmer=LEMMA)`, the `pattern.en.singularize()` and `conjugate()` functions are used to normalize
 words if a
-<a href="/pages/pattern-en#parse" class="link-maintenance">parsed</a>
+<a href="https://github.com/clips/pattern/wiki/pattern-en#parse" class="link-maintenance">parsed</a>
  `Sentence` or `Text` is given. This is more robust, but also
 slower.
 
@@ -1206,14 +1206,14 @@ features. Useful techniques that may increase performance include:
 
 -   Filter out noise. Raise the word count threshold with `Document(threshold=0)`.
 -   Use
-    <a href="/pages/pattern-en#parser" class="link-maintenance">part-of-speech tagging</a>
+    <a href="https://github.com/clips/pattern/wiki/pattern-en#parser" class="link-maintenance">part-of-speech tagging</a>
     to select specific types of words (e.g., adjectives, punctuation,
     ...)
 -   Lemmatize features (*purred* → *purr*) with
-    <a href="/pages/pattern-en#parser" class="link-maintenance">pattern.en</a>'s
+    <a href="https://github.com/clips/pattern/wiki/pattern-en#parser" class="link-maintenance">pattern.en</a>'s
     `parse(lemmata=True)`.
 -   Use
-    <a href="/pages/pattern-en#ngram" class="link-maintenance">ngrams</a>
+    <a href="https://github.com/clips/pattern/wiki/pattern-en#ngram" class="link-maintenance">ngrams</a>
     or `chngrams()` as features.
 
 Note that you can pass a custom dictionary of `(feature,` `weight)`-items to the `Document()` constructor, instead of a string.

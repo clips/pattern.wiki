@@ -65,7 +65,7 @@ dash:
 The examples above can also be resolved with (faster) regular
 expressions. The pattern.search module is more useful with *parsed*
 sentences. The pattern.en module has a
-<a href="/pages/pattern-en#parser" class="link-maintenance">parser</a>
+<a href="https://github.com/clips/pattern/wiki/pattern-en#parser" class="link-maintenance">parser</a>
 that takes a string and assigns a part-of-speech tag to each word (e.g.,
 `NN` = noun, `VB` =
 verb, `JJ` = adjective). The parser also
@@ -239,7 +239,7 @@ words and taxonomy terms. For example:
 `Constraint` from the given string. It
 takes the same optional parameters as the constructor. Uppercase words
 in the given string indicate a
-<a href="/pages/MBSP-tags" class="link-maintenance">part-of-speech tag</a>
+<a href="https://github.com/clips/pattern/wiki/MBSP-tags" class="link-maintenance">part-of-speech tag</a>
 (e.g., `NN`, `JJ`,
 `VP`) or a taxonomy term (e.g. `PRODUCT`, `PERSON`).
 
@@ -449,7 +449,7 @@ Each `Word` in a `Match` or `Match.group()` has the following attributes:
 
 When `search()` or `match()` is given a string, `Word` objects are created when the `Match` is returned. When given a parsed `Sentence`, `Word` objects are linked from the sentence.
 These have extra attributes. For an overview of `Sentence`, `Chunk` and `Word`, see the
-<a href="/pages/pattern-en#tree" class="link-maintenance">parse tree</a>
+<a href="https://github.com/clips/pattern/wiki/pattern-en#tree" class="link-maintenance">parse tree</a>
 documentation.
 
  

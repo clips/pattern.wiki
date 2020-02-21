@@ -903,7 +903,7 @@ tried:
 </table>
 
 All date formats used in
-<a href="/pages/pattern-web" class="link-maintenance">pattern.web</a>
+<a href="https://github.com/clips/pattern/wiki/pattern-web" class="link-maintenance">pattern.web</a>
 (e.g., Twitter search result) are automatically detected.  
 For an overview of date format syntax, see:
 <http://docs.python.org/library/time.html#time.strftime>.  

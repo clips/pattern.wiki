@@ -58,25 +58,25 @@ Download
 <tr class="odd">
 <td><h2 id="modules">Modules</h2>
 <ul>
-<li><a href="/pages/pattern-web">pattern.web</a></li>
-<li><a href="/pages/pattern-db">pattern.db</a></li>
-<li><a href="/pages/pattern-en">pattern.en</a> | <a href="/pages/pattern-es">es</a> | <a href="/pages/pattern-de">de</a> | <a href="/pages/pattern-fr">fr</a> | <a href="/pages/pattern-it">it</a> | <a href="/pages/pattern-nl">nl</a></li>
-<li><a href="/pages/pattern-search">pattern.search</a></li>
-<li><a href="/pages/pattern-vector">pattern.vector</a></li>
-<li><a href="/pages/pattern-graph">pattern.graph</a> </li>
+<li><a href="https://github.com/clips/pattern/wiki/pattern-web">pattern.web</a></li>
+<li><a href="https://github.com/clips/pattern/wiki/pattern-db">pattern.db</a></li>
+<li><a href="https://github.com/clips/pattern/wiki/pattern-en">pattern.en</a> | <a href="https://github.com/clips/pattern/wiki/pattern-es">es</a> | <a href="https://github.com/clips/pattern/wiki/pattern-de">de</a> | <a href="https://github.com/clips/pattern/wiki/pattern-fr">fr</a> | <a href="https://github.com/clips/pattern/wiki/pattern-it">it</a> | <a href="https://github.com/clips/pattern/wiki/pattern-nl">nl</a></li>
+<li><a href="https://github.com/clips/pattern/wiki/pattern-search">pattern.search</a></li>
+<li><a href="https://github.com/clips/pattern/wiki/pattern-vector">pattern.vector</a></li>
+<li><a href="https://github.com/clips/pattern/wiki/pattern-graph">pattern.graph</a> </li>
 </ul>
 <p>*Helper modules*</p>
 <ul>
-<li><a href="/pages/pattern-metrics">pattern.metrics</a></li>
-<li><a href="/pages/pattern-canvas">canvas.js</a></li>
+<li><a href="https://github.com/clips/pattern/wiki/pattern-metrics">pattern.metrics</a></li>
+<li><a href="https://github.com/clips/pattern/wiki/pattern-canvas">canvas.js</a></li>
 </ul>
 <p>*Command-line*</p>
 <ul>
-<li><a href="/pages/pattern-shell">Command-line interface</a></li>
+<li><a href="https://github.com/clips/pattern/wiki/pattern-shell">Command-line interface</a></li>
 </ul></td>
 <td><h2 id="contribute"><span id="contribute"></span>Contribute</h2>
 <ul>
-<li><a href="/pages/pattern-dev">Developer documentation</a></li>
+<li><a href="https://github.com/clips/pattern/wiki/pattern-dev">Developer documentation</a></li>
 <li><a href="https://github.com/clips/pattern">GitHub repository</a></li>
 <li><a href="http://groups.google.com/group/pattern-for-python">Google group</a></li>
 </ul>
@@ -429,44 +429,44 @@ Case studies with hands-on source code examples.
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><p><a href="/pages/modeling-creativity-with-a-semantic-network-of-common-sense"><img src="media/pattern_example_semantic_network.jpg" width="70" height="70" /><br />
+<td><p><a href="https://github.com/clips/pattern/wiki/modeling-creativity-with-a-semantic-network-of-common-sense"><img src="media/pattern_example_semantic_network.jpg" width="70" height="70" /><br />
 </a></p></td>
 <td> </td>
 <td>*modeling creativity with a semantic network of common sense *<span class="small">(2013)</span> <br />
-This case study offers a computational model of creativity, by representing the mind as a semantic network of common sense, using <a href="/pages/pattern-graph" class="link-maintenance">pattern.graph</a> &amp; <a href="/pages/pattern-web" class="link-maintenance">web</a>.<br />
-<a href="/pages/modeling-creativity-with-a-semantic-network-of-common-sense">read more »</a></td>
+This case study offers a computational model of creativity, by representing the mind as a semantic network of common sense, using <a href="https://github.com/clips/pattern/wiki/pattern-graph" class="link-maintenance">pattern.graph</a> &amp; <a href="https://github.com/clips/pattern/wiki/pattern-web" class="link-maintenance">web</a>.<br />
+<a href="https://github.com/clips/pattern/wiki/modeling-creativity-with-a-semantic-network-of-common-sense">read more »</a></td>
 </tr>
 <tr class="even">
-<td><p><a href="/pages/using-wiktionary-to-build-an-italian-part-of-speech-tagger" class="noexternal"><img src="media/pattern_example_italian.jpg" width="70" height="70" /><br />
+<td><p><a href="https://github.com/clips/pattern/wiki/using-wiktionary-to-build-an-italian-part-of-speech-tagger" class="noexternal"><img src="media/pattern_example_italian.jpg" width="70" height="70" /><br />
 </a></p></td>
 <td> </td>
 <td>*using wiktionary to build an italian part-of-speech tagger *<span class="small">(2013)</span><br />
-This case study demonstrates how a part-of-speech tagger for Italian (see <a href="/pages/pattern-it" class="link-maintenance">pattern.it</a>) can be built by mining Wiktionary and Wikipedia.  <br />
-<a href="/pages/using-wiktionary-to-build-an-italian-part-of-speech-tagger">read more »</a></td>
+This case study demonstrates how a part-of-speech tagger for Italian (see <a href="https://github.com/clips/pattern/wiki/pattern-it" class="link-maintenance">pattern.it</a>) can be built by mining Wiktionary and Wikipedia.  <br />
+<a href="https://github.com/clips/pattern/wiki/using-wiktionary-to-build-an-italian-part-of-speech-tagger">read more »</a></td>
 </tr>
 <tr class="odd">
-<td><p><a href="/pages/using-wikicorpus-nltk-to-build-a-spanish-part-of-speech-tagger" class="noexternal"><img src="media/pattern_example_spanish.jpg" width="70" height="70" /><br />
+<td><p><a href="https://github.com/clips/pattern/wiki/using-wikicorpus-nltk-to-build-a-spanish-part-of-speech-tagger" class="noexternal"><img src="media/pattern_example_spanish.jpg" width="70" height="70" /><br />
 </a></p></td>
 <td> </td>
 <td>*using wikicorpus and nltk to build a spanish part-of-speech tagger *<span class="small">(2012)</span><br />
-This case study demonstrates how a part-of-speech tagger for Spanish (see <a href="/pages/pattern-es" class="link-maintenance">pattern.es</a>) can be built by using NLTK and the freely available Wikicorpus.<br />
-<a href="/pages/using-wikicorpus-nltk-to-build-a-spanish-part-of-speech-tagger">read more »</a></td>
+This case study demonstrates how a part-of-speech tagger for Spanish (see <a href="https://github.com/clips/pattern/wiki/pattern-es" class="link-maintenance">pattern.es</a>) can be built by using NLTK and the freely available Wikicorpus.<br />
+<a href="https://github.com/clips/pattern/wiki/using-wikicorpus-nltk-to-build-a-spanish-part-of-speech-tagger">read more »</a></td>
 </tr>
 <tr class="even">
-<td><p><a href="/pages/pattern-examples-elections" class="noexternal"><img src="media/pattern_example_elections.jpg" width="70" height="70" /><br />
+<td><p><a href="https://github.com/clips/pattern/wiki/pattern-examples-elections" class="noexternal"><img src="media/pattern_example_elections.jpg" width="70" height="70" /><br />
 </a></p></td>
 <td> </td>
 <td>*belgian elections**, twitter sentiment analysis *<span class="small">(2010)</span><br />
-This case study uses sentiment analysis (e.g., positive or negative tone) on 7,500 Dutch and French tweets (see <a href="/pages/pattern-web" class="link-maintenance">pattern.web</a> | <a href="/pages/pattern-nl" class="link-maintenance">nl</a> | <a href="/pages/pattern-fr" class="link-maintenance">fr</a>) in the weeks before the Belgian 2010 elections.<br />
-<a href="/pages/pattern-examples-elections">read more »</a></td>
+This case study uses sentiment analysis (e.g., positive or negative tone) on 7,500 Dutch and French tweets (see <a href="https://github.com/clips/pattern/wiki/pattern-web" class="link-maintenance">pattern.web</a> | <a href="https://github.com/clips/pattern/wiki/pattern-nl" class="link-maintenance">nl</a> | <a href="https://github.com/clips/pattern/wiki/pattern-fr" class="link-maintenance">fr</a>) in the weeks before the Belgian 2010 elections.<br />
+<a href="https://github.com/clips/pattern/wiki/pattern-examples-elections">read more »</a></td>
 </tr>
 <tr class="odd">
-<td><p><a href="/pages/pattern-examples-100days" class="noexternal"><img src="media/pattern_example_100days.jpg" width="70" height="70" /><br />
+<td><p><a href="https://github.com/clips/pattern/wiki/pattern-examples-100days" class="noexternal"><img src="media/pattern_example_100days.jpg" width="70" height="70" /><br />
 </a></p></td>
 <td> </td>
 <td>*web mining and visualization *<span class="small">(2010)</span><br />
 This case study uses a number of different approaches to mine, correlate and visualize about 6,000 Google News items and 70,000 tweets. <br />
-<a href="/pages/pattern-examples-100days">read more »</a></td>
+<a href="https://github.com/clips/pattern/wiki/pattern-examples-100days">read more »</a></td>
 </tr>
 </tbody>
 </table>

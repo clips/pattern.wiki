@@ -398,7 +398,7 @@ The pattern.graph module has a JavaScript counterpart (graph.js) that
 can be used to visualize a graph in a web page, as a HTML &lt;canvas&gt;
 element. The HTML &lt;canvas&gt; element allows dynamic, scriptable
 rendering of 2D shapes and bitmap images (see also
-Pattern's <a href="/pages/pattern-canvas" class="link-maintenance">canvas.js</a>).
+Pattern's <a href="https://github.com/clips/pattern/wiki/pattern-canvas" class="link-maintenance">canvas.js</a>).
 
 `Graph.export(`) creates a new file
 folder at the given `path` with an

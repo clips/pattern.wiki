@@ -426,11 +426,11 @@ you need to supply gender (`MALE`, `FEMALE`, `NEUTRAL`) and role (`SUBJECT`, `OB
 
 For parsing there is `parse()`, `parsetree()` and `split()`. The `parse()` function annotates words in the given
 string with their part-of-speech
-<a href="/pages/mbsp-tags" class="link-maintenance">tags</a> (e.g.,
+<a href="https://github.com/clips/pattern/wiki/mbsp-tags" class="link-maintenance">tags</a> (e.g.,
 `NN` for nouns and `VB` for verbs). The `parsetree()` function takes a string and
 returns a tree of nested objects (`Text`
 → `Sentence` → `Chunk` → `Word`). The `split()` function takes the output of `parse()` and returns a `Text`. See the pattern.en documentation
-(<a href="/pages/pattern-en#tree" class="link-maintenance">here</a>) how
+(<a href="https://github.com/clips/pattern/wiki/pattern-en#tree" class="link-maintenance">here</a>) how
 to manipulate `Text` objects. 
 
     >>> from pattern.de import parse, split
