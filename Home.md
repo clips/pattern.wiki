@@ -25,7 +25,9 @@ Download
 </colgroup>
 <tbody>
 <tr class="odd">
+<td><a href="https://github.com/clips/pattern/archive/refs/heads/master.zip"><img src="/sites/all/themes/clips/g/download.gif" alt="download" /></a></td>
 <td><strong>Pattern 3.6</strong> | <a href="media/pattern-3.6.zip">download 3.6 master</a> (.zip, 23MB)<br />
+<td><strong>Pattern 2.7</strong> | <a href="media/pattern-2.7.zip">download 2.7</a> (.zip, 23MB)<br />
 
 <ul>
 <li>Requires: Python 3.6 (current version) or Python 2.5+ (previous version) on Windows | Mac | Linux</li>
