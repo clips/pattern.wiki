@@ -92,8 +92,9 @@ Download
 Installation
 ------------
 
-Pattern is written for Python 2.5+ (no support for Python 3 yet). The
-module has no external dependencies, except `LSA` in the pattern.vector module, which
+Pattern is written for Python 2.5+ and recently added support for Python 3.6 -- however, note that these wiki instructions have not yet been updated with the instructions for Python 3.6. 
+
+The module has no external dependencies, except `LSA` in the pattern.vector module, which
 requires [NumPy](http://numpy.scipy.org/) (installed by default on Mac
 OS X). 
 
