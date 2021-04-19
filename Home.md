@@ -25,14 +25,14 @@ Download
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><a href="media/pattern-2.6.zip"><img src="/sites/all/themes/clips/g/download.gif" alt="download" /></a></td>
-<td><strong>Pattern 2.7</strong> | <a href="media/pattern-2.7.zip">download</a> (.zip, 23MB)<br />
-<td><strong>Pattern 3.6</strong> | <a href="media/pattern-3.6.zip">download</a> (.zip, 23MB)<br />
+<td><a href="https://github.com/clips/pattern/archive/refs/heads/master.zip"><img src="/sites/all/themes/clips/g/download.gif" alt="download" /></a></td>
+<td><strong>Pattern 3.6</strong> | <a href="media/pattern-3.6.zip">download 3.6 master</a> (.zip, 23MB)<br />
+<td><strong>Pattern 2.7</strong> | <a href="media/pattern-2.7.zip">download 2.7</a> (.zip, 23MB)<br />
 
 <ul>
-<li>Requires: Python 2.5+ or Python 3.6 on Windows | Mac | Linux</li>
+<li>Requires: Python 3.6 (current version) or Python 2.5+ (previous version) on Windows | Mac | Linux</li>
 <li>Licensed under <a href="http://www.linfo.org/bsdlicense.html">BSD</a></li>
-<li>Latest releases: <a href="https://github.com/clips/pattern/archive/refs/heads/master.zip">3.6 master.zip</a> | <a href="media/pattern-2.6.zip" class="noexternal">2.6</a> | <a href="media/pattern-2.5.zip" class="noexternal">2.5</a> | <a href="media/pattern-2.4.zip" class="noexternal">2.4</a> | <a href="media/pattern-2.3.zip" class="noexternal">2.3</a> | <a href="media/pattern-2.2.zip" class="noexternal">2.2</a> | <a href="media/pattern-2.1.zip" class="noexternal">2.1</a> | <a href="media/pattern-2.0.zip" class="noexternal">2.0</a></li>
+<li>Latest releases: <a href="https://github.com/clips/pattern/archive/refs/heads/master.zip">3.6 master</a> | <a href="media/pattern-2.7.zip" class="noexternal">2.7</a> | <a href="media/pattern-2.6.zip" class="noexternal">2.6</a> | <a href="media/pattern-2.5.zip" class="noexternal">2.5</a> | <a href="media/pattern-2.4.zip" class="noexternal">2.4</a> | <a href="media/pattern-2.3.zip" class="noexternal">2.3</a> | <a href="media/pattern-2.2.zip" class="noexternal">2.2</a> | <a href="media/pattern-2.1.zip" class="noexternal">2.1</a> | <a href="media/pattern-2.0.zip" class="noexternal">2.0</a></li>
 <li>Authors:<br />
  Tom De Smedt (<em>tom at organisms.be</em>)<br />
  Walter Daelemans </li>
