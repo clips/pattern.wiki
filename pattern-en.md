@@ -26,7 +26,7 @@ Documentation
     chunker)*
 -   [Parse trees](#tree)
 -   [Sentiment](#sentiment)
--   [Mood & modality](#modality)
+-   [Mood & modality](#mood--modality)
 -   [WordNet](#wordnet)
 -   [Wordlists](#wordlist)
 
