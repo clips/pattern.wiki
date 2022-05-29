@@ -45,16 +45,18 @@ non-overlapping matches in the given sentence. The `match()` function returns th
 
     [Match(words=[Word('rabbit')])]
 
-Search strings can contain a wildcard character at the `\*start`, at the `end\*`, at `\*both\*` ends or `in\*between`:
+Search strings can contain a wildcard character (`*`) at the `*start`, at the `end*`, at `*both*` ends or `in*between`:
 
     >>> print search('rabbit*', 'big white rabbit')
-    >>> print search('rabbit*', 'big white rabbits')
 
     [Match(words=[Word('rabbit')])]
+
+    >>> print search('rabbit*', 'big white rabbits')
+
     [Match(words=[Word('rabbits')])]
 
 Search strings can contain multiple options separated by a vertical
-dash:
+dash (`|`):
 
     >>> print search('rabbit|cony|bunny', 'big black bunny')
 
@@ -137,7 +139,7 @@ corresponds to the entire sequence of constraints, the phrase is a
 match. The search is case-insensitive.
 
 Constraints can be constructed for syntax (e.g., find all adjectives)
-and semantics (e.g., find all product names). For example, `Pattern.fromstring("NP` `be` `\*` `than` `NP")`
+and semantics (e.g., find all product names). For example, `Pattern.fromstring("NP` `be` `*` `than` `NP")`
 matches phrases such as *__the
 cat__ was faster than __the
 mouse__*, and *__Chuck
@@ -179,6 +181,7 @@ For example:
     [Word(u'Chuck/NNP'), Word(u'Norris/NNP')]
     [Word(u'Dolph/NNP'), Word(u'Lundgren/NNP')]
 
+For `{}` see below: *[Constraint string syntax](#constraint-string-syntax)*.
  
 
 ------------------------------------------------------------------------
@@ -319,8 +322,8 @@ The characters listed in the table must be escaped if used as content
 -   the word tags and/or chunk tags match those defined in the
     constraint.
 
-It is case-insensitive. Individual terms in `Constraint.words` can contain wildcards (`\*`). Some part-of-speech-tags can also
-contain wildcards: `NN\*`, `VB\*`, `JJ\*`, `RB\*`, `PR\*`, `WP\*`.
+It is case-insensitive. Individual terms in `Constraint.words` can contain wildcards (`*+?`). Some part-of-speech-tags can also
+contain wildcards: `NN*`, `VB*`, `JJ*`, `RB*`, `PR*`, `WP*`.
 
 The following example demonstrates the use of optional and multiple
 constraints:
@@ -521,7 +524,7 @@ functions that can be customized to yield the semantic type of a term.
     classifier.children(term)   # Returns a list of children for a term.
 
 This is useful because taxonomy terms can't include wildcards (i.e., the
-`\*` character is taken literally).
+`*` character is taken literally).
 
     >>> from pattern.search import taxonomy, search
     >>> from pattern.search import Classifier
